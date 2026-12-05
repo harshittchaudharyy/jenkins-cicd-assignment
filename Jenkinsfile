@@ -21,6 +21,7 @@ pipeline {
                 echo Starting Build...
                 echo Jenkins CI/CD Build Successful!
                 '''
+		echo 'Testing automatic Pipeline trigger from GitHub!'
             }
         }
 
